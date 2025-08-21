@@ -1,0 +1,12 @@
+name: smoke
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello"
+      - run: sleep 5
+      - run: echo "done"
